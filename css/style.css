@@ -435,27 +435,14 @@ address {
   position: relative;
 }
 
-.about__image-placeholder {
+.about__image {
+  width: 100%;
+  height: auto;
   aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center top;
   border-radius: var(--radius-lg);
-  overflow: hidden;
-  background: var(--color-bg-tinted);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  border: 2px dashed var(--color-border);
-}
-
-.about__image-placeholder svg {
-  width: 120px;
-  opacity: 0.6;
-}
-
-.about__image-text {
-  margin-top: var(--space-md);
-  font-size: 0.875rem;
-  color: var(--color-text-muted);
+  box-shadow: var(--shadow-lg);
 }
 
 .about__lead {
@@ -564,7 +551,35 @@ address {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: var(--space-lg);
-  margin-bottom: var(--space-3xl);
+  margin-bottom: var(--space-2xl);
+}
+
+.services__grid--four {
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-xl);
+}
+
+.service-card__icon {
+  width: 48px;
+  height: 48px;
+  color: var(--color-primary);
+  margin-bottom: var(--space-md);
+}
+
+.services__teletherapy {
+  text-align: center;
+  padding: var(--space-xl) 0 0;
+  border-top: 1px solid var(--color-border-light);
+}
+
+.services__teletherapy-note {
+  font-size: 1rem;
+  color: var(--color-text-light);
+}
+
+.services__teletherapy-note strong {
+  color: var(--color-primary);
+  font-weight: 600;
 }
 
 .service-card {
